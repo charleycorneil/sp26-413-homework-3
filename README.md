@@ -1,7 +1,3 @@
-Of course! Let’s keep it natural but thorough. You’ll want three sections, each with your voice. Here’s a customizable outline:
-
----
-
 ## Child Themes
 
 A child theme is basically my way of customizing my parent theme without messing with the original files. It inherits everything from the parent but lets me tweak what I need. This way, if the parent theme updates, my changes stay safe. In my child theme, for example, I modified the single post layout while the rest still leans on the parent.
